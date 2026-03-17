@@ -1,0 +1,140 @@
+:root {
+    --bg: #faf9f6;
+    --text: #1a1a1a;
+    --accent: #e63946;
+    --gray: #e0e0e0;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    padding: 4rem 2rem;
+    text-align: center;
+    border-bottom: 1px solid var(--gray);
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.tagline {
+    font-style: italic;
+    color: #666;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border: 1px solid var(--gray);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+
+.price {
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
+button {
+    background: var(--text);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    font-size: 0.8rem;
+}
+
+button:hover {
+    background: var(--accent);
+}
+
+footer {
+    text-align: center;
+    padding: 4rem;
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* ── Navigation ── */
+nav {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #666;
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.08rem;
+    text-transform: uppercase;
+    padding-bottom: 2px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+nav a:hover {
+    color: var(--text);
+    border-bottom-color: var(--text);
+}
+
+nav a.nav-active {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+    font-weight: bold;
+}
+
+.nav-separator {
+    color: #ccc;
+}
+
+/* ── Avertissement produit ── */
+.warning {
+    font-size: 0.75rem;
+    color: #999;
+    font-style: italic;
+    margin: 0.25rem 0;
+}
+
+/* ── Images produits page 2 ── */
+.product-img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 1.5rem;
+}
